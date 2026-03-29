@@ -41,7 +41,7 @@
         "@google/generative-ai": "^0.21.0",
         "@hello-pangea/dnd": "^17.0.0",
         "@mendable/firecrawl-js": "1.18.2",
-        "@modelcontextprotocol/sdk": "^1.10.2",
+        "@modelcontextprotocol/sdk": "^1.26.0",
         "@octokit/rest": "^21.1.1",
         "@posthog/ai": "^3.3.2",
         "@radix-ui/react-alert-dialog": "^1.1.11",
